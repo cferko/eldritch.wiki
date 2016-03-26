@@ -8,24 +8,21 @@ We wish to adhere to the principles of gamification in designing tasks and choos
 
 We aim to meet criteria (1)-(3) using the principles of gamification, which leverage natural motivators such as socializing; learning mastery of new skills; competition, achievement, and status; and autonomy in deciding how a job is done. In particular, gamification advocates the use of rewards like points, achievement badges and levels, the filling of progress bars, virtual currency, etc., in providing feedback (2) and delineating progress (1).
 
-## Assessed and Non-Assessed Tasks
+## Categories of Tasks
 
-During the course of the "live" segment of Eldritch, students should (hopefully!) transition fluidly between several states:
+During the course of the "live" segment of Eldritch, students should (hopefully!) transition fluidly between different kinds of states. Sometimes students will be passively acquiring information, and at other times they will be actively applying it to problems; sometimes they will be working individually on their computers, and at other times they will be collaborating face-to-face; at times they will be working on non-technical, story-related tasks, and at other times they will be thinking quantitatively.
 
-* Information acquisition. This is the state of reading exposition in one of the Jupyter notebooks or listening as the game masters make plot-related announcements.
-* Individual problem-solving. In this state, the student is thinking individually about how to complete one of the formal tasks or writing code in his personal Jupyter notebook.
-* Collaboration. This is the state of working with other students or game masters, either to combine their ideas and solve a larger problem, to discuss a decision point which has been posed to them, to negotiate in an inter-house conflict, or to explain or justify the results of one of their analyses.
+We wish to structure each of these different "states" of game participation around a task which makes the goal of that state clear and gives appropriate feedback and progress. To this end, we have classified the tasks in Eldritch into several different, defined types.
 
-In observance of criterion (2) for flow, we wish to provide clear feedback and sense of progress in each of these three phases. However, it would be inappropriate to use the same types of tasks and assessments to measure the quality of output in each of these phases. Thus we have created several different types of tasks, each meant to enrich the above states in different ways.
-* Challenges. These are optional tasks embedded in students' notebooks which are not assessed; they are, in effect, suggested exercises to help improve students' understanding. The goal of challenges is to make information acquisition more active.
-* Programming encounters. These are assessed tasks, in which the students complete an activity and receive in-game rewards based on their work. Whereas challenges often involve "what-if" and "thinking questions," all encounters involve the production of concrete output.
-* Role-playing encounters. These are assessed tasks which ask students to act out a scene in the game world as their characters would. Some such encounters are technical (a game master asks House Cadon to justify their choice between competing designs, asking them which analysis results support their decision and contemplating the in-game consequences), some are diplomatic (House Larenthil and House Oraite argue about which of them will transport Eldershards from a mine to the capitol), and some are philosophical (a game masters asks students in House Kjaldar whether it is moral to watch all citizens of the city with their magical sensors, even though most are innocent).
-* Decisions. These are non-technical tasks in which the characters make a choice that affects the game world. For example, students in House Ghammara will choose whether to offer sanctuary in one of their enclaves to a despised criminal; doing so increases their in-game wealth and hence influence, but draws the ire of other houses.
+* Exercises. These are optional tasks embedded in students' notebooks which are not assessed; they are, in effect, suggested exercises to help improve students' understanding. The goal of exercises is to make information acquisition more active. (Note: due to the dull connotation of the word "exercise," this term is not used in student-facing material.)
+* Encounters. These are assessed programming tasks, in which the students complete an activity and receive in-game rewards based on their work. Whereas exercises often ask "what-if" and "thinking questions," all encounters involve the production of concrete output. Students' solutions to encounters are scored by computer and they receive in-game rewards based on the results.
+* Parleys. These are role-playing tasks in which students have an in-game conversation with a game master, acting as their characters. Some such encounters are technical (a game master asks House Cadon to justify their choice between competing designs, asking them which analysis results support their decision and contemplating the in-game consequences), some are diplomatic (House Larenthil and House Oraite argue about which of them will transport Eldershards from a mine to the capitol), and some are philosophical (a game masters asks students in House Kjaldar whether it is moral to watch all citizens of the city with their magical sensors, even though most are innocent).
+* Ultimatums. These are non-technical tasks in which the characters make a choice that affects the game world. For example, students in House Ghammara will choose whether to offer sanctuary in one of their enclaves to a despised criminal; doing so increases their in-game wealth and hence influence, but draws the ire of other houses.
 * Brainstorms. These are lateral thinking exercises that create short bursts of intense collaboration and idea generation. Typically, students are asked to list as many examples of something as possible within a short time frame. For example, House Micaeli is asked to list as many characteristics of sound as they can think of (pitch, volume, duration, rate of change of pitch, presence of multiple pitches, consonance or dissonance between these pitches...). These brainstorms usually inform a later programming encounter (in this case, writing code to extract those characteristics from sound data).
 
 ## Encounters
 
-Assessed tasks are referred to as "encounters" in the game text.
+Although all encounters are assessed programming tasks, some are aimed at individual students and some at groups.
 
 __Individual programming encounters.__ These are exercises which are embedded in students' personal Jupyter notebooks. Here is an example from the human tutorial:
 
@@ -37,11 +34,13 @@ __Group programming encounters.__ We wish to avoid fragmenting groups by allowin
 
 To submit a group programming exercise, one student defines the variable with the name corresponding to the task and attempts to submit using `%checkpoint`. The notebook will remind the student that this is a group example and verify that he wishes to submit; afterwards, each of the other group members must run `%checkpoint`, at which point their notebooks will prompt them to approve the group submission. Only when all group members have approved a submission will it be scored and the results reported.
 
-__Role-playing encounters.__ These tasks, though sometimes not directly programming related, reinforce the direction and structure of the other tasks as required by condition (1) for flow. These encounters involve a game master having an in-character discussion with one or more groups of students. For example, here are the game master instructions for one encounter between Houses 
+## Parleys
 
-> 
+__Parleys.__ These tasks, though sometimes not directly programming related, reinforce the direction and structure of the other tasks as required by condition (1) for flow. These encounters involve a game master having an in-character discussion with one or more groups of students. For example, here are the game master instructions for one encounter between Houses 
 
-Some role-playing encounters involve more philosophical questions, which are meant to deepen students' connection with the game world. Here are the game master instructions for a discussion-focused encounter:
+> TODO
+
+Some parleys involve more philosophical questions, which are meant to deepen students' connection with the game world. Here are the game master instructions for a discussion-focused encounter:
 
 > Several minutes after House Sayrn reaches the notebook revealing that their sentiment analysis can be used to recreate intelligent forgelings, approach the group and introduce yourself as a member of House Phaelanmyr. "I was never here," you say, "and though you may not believe me, this secret of yours is safe with me. But I am curious. Do you really think it's right? To play god, and all that -- to bring more intelligent machines into the world, whether they want it or not? No forgeling chose to be created." Ask follow-up questions to prompt further if they take a stance.
 
