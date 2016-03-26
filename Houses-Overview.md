@@ -1,4 +1,4 @@
-This is a work-in-progress page which will be updated as time permits.
+This is a work-in-progress page. The goal is to summarize the campaigns for each of the twelve houses at a high level, including the flavor of tasks they will be working on (simulation, analytical modeling, feature extraction and learning, etc.), the real-world subject area which inspired the campaign, the relative level of difficulty/abstraction for the campaign, and so forth. These descriptors might be useful in informing the assignment of students to houses.
 
 House Cadon. This house was formed by those bearing the Mark of Making. Creators of the
 forgelings, the airships (with House Larenthil), and Zephyr (with House Oraite), the members
