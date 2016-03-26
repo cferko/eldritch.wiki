@@ -31,7 +31,7 @@ Prior to the "live" component of Eldritch, each student is assigned to a charact
 
 In addition, students complete an additional tutorial component in addition to the "basic" segment above, which is determined by the character's in-game race. These confer more specialized knowledge which will be needed for sophisticated tasks in the "live" segment of the game.
 
-For example, students with the Forgeling race will complete a short tutorial component focusing on random number generation using the (numpy.random)[http://docs.scipy.org/doc/numpy/reference/routines.random.html] library. This will equip them for the campaigns which require simulation or sampling; for example, House Donric's main campaign involves simulating the results of battles, which requires random number generation to handle uncertainty. The learning goals for the Forgeling extended tutorial include
+For example, students with the Forgeling race will complete a short tutorial component focusing on random number generation using the [numpy.random](http://docs.scipy.org/doc/numpy/reference/routines.random.html) library. This will equip them for the campaigns which require simulation or sampling; for example, House Donric's main campaign involves simulating the results of battles, which requires random number generation to handle uncertainty. The learning goals for the Forgeling extended tutorial include
 
 1. Generation of random samples.
 * Be able to sample a random integer between upper and lower bound values.
@@ -42,4 +42,4 @@ For example, students with the Forgeling race will complete a short tutorial com
 * Understand how to repeat a random calculation many times using a `for` loop.
 * Know how to examine simple statistical results of ensembles of simulations, such as averages.
 
-Students with the Kalashi race will complete an extended tutorial which introduces them to some plotting and visualization tools using (matplotlib)[http://matplotlib.org/].
+Students with the Kalashi race will complete an extended tutorial which introduces them to some plotting and visualization tools using [matplotlib](http://matplotlib.org)
