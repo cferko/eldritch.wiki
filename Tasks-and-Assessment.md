@@ -18,10 +18,21 @@ During the course of the "live" segment of Eldritch, students should (hopefully!
 
 In observance of criterion (2) for flow, we wish to provide clear feedback and sense of progress in each of these three phases.
 
-# Encounters
+## Encounters
 
 Assessed tasks are referred to as "encounters" in the game text.
 
-__Programming encounters.__ These are exercises which are embedded in students' individual Jupyter notebooks. Here is an example from the human tutorial:
+__Individual programming encounters.__ These are exercises which are embedded in students' individual Jupyter notebooks. Here is an example from the human tutorial:
 
 > Challenge. In the cell below, define a function called translated_greeting which takes in a person as an input. If the person's race is "Kalashi", then the function should return "Adar kolesq.", which is a common greeting in the Kal language. If the person's race is not "Kalashi", the function should return "Hello."
+
+> def translated_greeting(person):
+>     # Your eldritch speech goes here.
+
+Although students may collaborate and discuss their solutions to these challenges, every student should submit an attempt separately. The game system recognizes an attempted solution which the student defines a variable with a specific name -- in this case, it is the function `translated_greeting`. Feedback is provided when the student next executes the `%checkpoint` magic, at which point the notebook calls a scoring routine which checks that their function has the correct behavior. If so, the checkpoint outputs a success message and awards *influence*, in-game points measuring progress, to the student's house. If desired, the game masters can project a public leaderboard which displays a bar chart of each house's total influence in real time.
+
+__Group programming encounters.__ We wish to avoid fragmenting groups by allowing students to work on individual encounters indefinitely without collaboration. To this end, some __group__ programming encounters allow only a single submission from each house. These are typically longer exercises with multiple subparts, so that students can work individually on sections and then combine their results on a single machine.
+
+To submit a group programming exercise, one student defines the variable with the name corresponding to the task and attempts to submit using `%checkpoint`. The notebook will remind the student that this is a group example and verify that he wishes to submit; afterwards, each of the other group members must run `%checkpoint`, at which point their notebooks will prompt them to approve the group submission. Only when all group members have approved a submission will it be scored and the results reported.
+
+__Role-playing encounters.__ 
