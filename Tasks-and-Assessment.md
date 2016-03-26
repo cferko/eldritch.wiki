@@ -35,4 +35,22 @@ __Group programming encounters.__ We wish to avoid fragmenting groups by allowin
 
 To submit a group programming exercise, one student defines the variable with the name corresponding to the task and attempts to submit using `%checkpoint`. The notebook will remind the student that this is a group example and verify that he wishes to submit; afterwards, each of the other group members must run `%checkpoint`, at which point their notebooks will prompt them to approve the group submission. Only when all group members have approved a submission will it be scored and the results reported.
 
-__Role-playing encounters.__ 
+__Role-playing encounters.__ These tasks, though sometimes not directly programming related, reinforce the direction and structure of the other tasks as required by condition (1) for flow. These encounters involve a game master having an in-character discussion with one or more groups of students. For example, here are the game master instructions for one encounter between Houses 
+
+> 
+
+Some role-playing encounters involve more philosophical questions, which are meant to deepen students' connection with the game world. Here are the game master instructions for a discussion-focused encounter:
+
+> Several minutes after House Sayrn reaches the notebook revealing that their sentiment analysis can be used to recreate intelligent forgelings, approach the group and introduce yourself as a member of House Phaelanmyr. "I was never here," you say, "and though you may not believe me, this secret of yours is safe with me. But I am curious. Do you really think it's right? To play god, and all that -- to bring more intelligent machines into the world, whether they want it or not? No forgeling chose to be created." Ask follow-up questions to prompt further if they take a stance.
+
+The purpose of this encounter is to probe the students' thoughts on the ethics of artificial intelligence. In this game world, creation of intelligent constructs has been forbidden after the production of forgelings, which were conscripted to fight a war between nations, was deemed tantamount to slavery. After having this discussion with students, the game master will complete a short rubric which judges their engagement in the conversation along several axes (number of students who participated, knowledge of game world events, strength of argument, etc.).
+
+## Multiplicity of Tasks
+
+A key mechanic of Eldritch is that more tasks become available over time, and students must make increasingly difficult decisions about how to delegate work and which tasks are most urgent.
+
+When the live segment of Eldritch begins, each house starts with a a single progression of tasks to focus on, their main quest. At some point within the first hour of the simulation, the house receives the option to pursue a secondary set of tasks, called a side quest. They may choose to divert their attention from the main quest to focus on this side quest, to divide their efforts so that some students work on each of the two quests, or to ignore the side quest entirely; each decision has plot consequences. 
+
+Around the halfway point, the game masters trigger an event called the *conclave*, in which students pause their work to cast votes for an election in the game world. The winning candidate then makes a brief announcement, creating a new bonus task that any and all houses can attempt. Influence will be awarded based on the number of houses that complete this new task and on the quality of their submissions; as above, each group may choose to ignore this if they are saturated.
+
+Finally, students will be periodically interrupted from their programming tasks with role-playing tasks that involve brief conversations. All in all, the students will need to divide their time between their main quest, side quest, bonus quest, and any role-playing tasks, with time management becoming more challenging as the game progresses.
