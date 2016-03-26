@@ -8,28 +8,30 @@ We wish to adhere to the principles of gamification in designing tasks and choos
 
 We aim to meet criteria (1)-(3) using the principles of gamification, which leverage natural motivators such as socializing; learning mastery of new skills; competition, achievement, and status; and autonomy in deciding how a job is done. In particular, gamification advocates the use of rewards like points, achievement badges and levels, the filling of progress bars, virtual currency, etc., in providing feedback (2) and delineating progress (1).
 
-## Assessed and Non-Assessed Time
+## Assessed and Non-Assessed Tasks
 
 During the course of the "live" segment of Eldritch, students should (hopefully!) transition fluidly between several states:
 
-* Passive attention. This is the state of reading exposition in one of the Jupyter notebooks or listening as the game masters make plot-related announcements.
+* Information acquisition. This is the state of reading exposition in one of the Jupyter notebooks or listening as the game masters make plot-related announcements.
 * Individual problem-solving. In this state, the student is thinking individually about how to complete one of the formal tasks or writing code in his personal Jupyter notebook.
 * Collaboration. This is the state of working with other students or game masters, either to combine their ideas and solve a larger problem, to discuss a decision point which has been posed to them, to negotiate in an inter-house conflict, or to explain or justify the results of one of their analyses.
 
-In observance of criterion (2) for flow, we wish to provide clear feedback and sense of progress in each of these three phases.
+In observance of criterion (2) for flow, we wish to provide clear feedback and sense of progress in each of these three phases. However, it would be inappropriate to use the same types of tasks and assessments to measure the quality of output in each of these phases. Thus we have created several different types of tasks, each meant to enrich the above states in different ways.
+* Challenges. These are optional tasks embedded in students' notebooks which are not assessed; they are, in effect, suggested exercises to help improve students' understanding. The goal of challenges is to make information acquisition more active.
+* Programming encounters. These are assessed tasks, in which the students complete an activity and receive in-game rewards based on their work. Whereas challenges often involve "what-if" and "thinking questions," all encounters involve the production of concrete output.
+* Role-playing encounters. These are assessed tasks which ask students to act out a scene in the game world as their characters would. Some such encounters are technical (a game master asks House Cadon to justify their choice between competing designs, asking them which analysis results support their decision and contemplating the in-game consequences), some are diplomatic (House Larenthil and House Oraite argue about which of them will transport Eldershards from a mine to the capitol), and some are philosophical (a game masters asks students in House Kjaldar whether it is moral to watch all citizens of the city with their magical sensors, even though most are innocent).
+* Decisions. These are non-technical tasks in which the characters make a choice that affects the game world. For example, students in House Ghammara will choose whether to offer sanctuary in one of their enclaves to a despised criminal; doing so increases their in-game wealth and hence influence, but draws the ire of other houses.
+* Brainstorms. These are lateral thinking exercises that create short bursts of intense collaboration and idea generation. Typically, students are asked to list as many examples of something as possible within a short time frame. For example, House Micaeli is asked to list as many characteristics of sound as they can think of (pitch, volume, duration, rate of change of pitch, presence of multiple pitches, consonance or dissonance between these pitches...). These brainstorms usually inform a later programming encounter (in this case, writing code to extract those characteristics from sound data).
 
 ## Encounters
 
 Assessed tasks are referred to as "encounters" in the game text.
 
-__Individual programming encounters.__ These are exercises which are embedded in students' individual Jupyter notebooks. Here is an example from the human tutorial:
+__Individual programming encounters.__ These are exercises which are embedded in students' personal Jupyter notebooks. Here is an example from the human tutorial:
 
 > Challenge. In the cell below, define a function called translated_greeting which takes in a person as an input. If the person's race is "Kalashi", then the function should return "Adar kolesq.", which is a common greeting in the Kal language. If the person's race is not "Kalashi", the function should return "Hello."
 
-> def translated_greeting(person):
->     # Your eldritch speech goes here.
-
-Although students may collaborate and discuss their solutions to these challenges, every student should submit an attempt separately. The game system recognizes an attempted solution which the student defines a variable with a specific name -- in this case, it is the function `translated_greeting`. Feedback is provided when the student next executes the `%checkpoint` magic, at which point the notebook calls a scoring routine which checks that their function has the correct behavior. If so, the checkpoint outputs a success message and awards *influence*, in-game points measuring progress, to the student's house. If desired, the game masters can project a public leaderboard which displays a bar chart of each house's total influence in real time.
+Although students may collaborate and discuss these challenges, every student should submit a solution separately. The game system recognizes an attempted solution which the student defines a variable with a specific name -- in this case, it is the function `translated_greeting`. Feedback is provided when the student next executes the `%checkpoint` magic, at which point the notebook calls a scoring routine which checks that their function has the correct behavior. If so, the checkpoint outputs a success message and awards *influence*, in-game points measuring progress, to the student's house. If desired, the game masters can project a public leader board which displays a bar chart of each house's total influence in real time.
 
 __Group programming encounters.__ We wish to avoid fragmenting groups by allowing students to work on individual encounters indefinitely without collaboration. To this end, some __group__ programming encounters allow only a single submission from each house. These are typically longer exercises with multiple subparts, so that students can work individually on sections and then combine their results on a single machine.
 
