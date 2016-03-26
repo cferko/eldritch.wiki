@@ -1,8 +1,8 @@
-## Knowledge Partitioning
+# Knowledge Partitioning
 
 The mechanic of in-game races allows us to spread prerequisite knowledge among multiple students within a group, so that they will need to collaborate in order to solve more complex tasks. 
 
-# The Basic Tutorial
+## The Basic Tutorial
 
 Prior to the "live" component of Eldritch, each student is assigned to a character with a given house and race. The students then complete a short tutorial which introduces them to the Jupyter environment and equips them with the programming background necessary to work on their campaign tasks. All students complete a "basic" segment of the tutorial, which introduces general computer science concepts which are required for most in-game tasks. The learning goals for the basic tutorial include:
 
@@ -27,7 +27,7 @@ Prior to the "live" component of Eldritch, each student is assigned to a charact
 * Be able to evaluate a function on arbitrary input.
 * Know how to create a new function using `def`. 
 
-# The Extended Tutorial
+## The Extended Tutorial
 
 In addition, students complete an additional tutorial component in addition to the "basic" segment above, which is determined by the character's in-game race. These confer more specialized knowledge which will be needed for sophisticated tasks in the "live" segment of the game.
 
