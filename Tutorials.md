@@ -7,10 +7,10 @@ The mechanic of in-game races allows us to spread prerequisite knowledge among m
 Prior to the "live" component of Eldritch, each student is assigned to a character with a given house and race. The students then complete a short tutorial which introduces them to the Jupyter environment and equips them with the programming background necessary to work on their campaign tasks. All students complete a "basic" segment of the tutorial, which introduces general computer science concepts which are required for most in-game tasks. The learning goals for the basic tutorial include:
 
 1. Familiarity with the Jupyter environment.
-* Understand how to run code within a cell.
-* Realize that code in cells can be modified and re-run, leading to different output.
-* Know how to insert additional cells, if one desires more space for analysis.
-* Know how to use the `%checkpoint` magic, which is used to save progress in-game.
+     * Understand how to run code within a cell.
+     * Realize that code in cells can be modified and re-run, leading to different output.
+     * Know how to insert additional cells, if one desires more space for analysis.
+     * Know how to use the `%checkpoint` magic, which is used to save progress in-game.
 2. Knowledge of basic data types and operations.
 * Be able to use the `print` statement in Python to display text.
 * Understand how to perform basic arithmetic operations on numeric data types, such as adding integers.
