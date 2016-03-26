@@ -30,7 +30,7 @@ the streets, the enclaves of House Ghammara provides a safe haven for those that
 - Main quest: Machine vision to process people's dreams
 - Side quest:
 
-House Jeordo -- Few  Marked Houses  are  as  simultaneously
+House Jeordo.  Few  Marked Houses  are  as  simultaneously
 loved  and  loathed  as  House Jeordo, Caeros'
 preeminent healers. House Jeordo healers have
 ended many a plague. healed many a life-threatening
@@ -46,37 +46,30 @@ House Kjaldar -- House Kjaldar is the banker of choice for the wealthy and power
 - Main quest: want entire city to be watched at all times. Art gallery problem and optimal sensor placement.
 - Side quest:
 
-House Larenthil.
-
-- Decide whether to scourge the earth. Main quest is weather, fluid dynamics, and related modeling.
+House Larenthil. The Larenthils are masters of sea and sky, using the Mark of Storm to control the weather and operate elemental airships.
+- Decide whether to scourge the earth with airships. Main quest is weather, fluid dynamics, and related modeling.
 - Side quest: CFD for airships.
 
-House Micaeli -- protection with prescience, mark of detection. Can see trouble coming and detect poison.  Secret: attackers are intelligent. Want to understand.
-
-- Main quest: signal processing. Want to understand attackers.
+House Micaeli. Nothing escapes the notice of House Micaeli, whose members bear the Mark of Detection and are master investigators, researchers, and spy catchers.
+- Main quest: signal processing. Want to parse aberrant speech.
 - Side quest: catching house Phiarlan spies? Tarnakan counterterrorism?
 
-House Oraite -- want teleportation. Information theory.
-
+House Oraite. Oraite carries the Mark of Passage and dominate the business of travel, operating the massive magical train called Zephyr which travels across Caeros.'
 - Main quest: want to enable teleportation to get massive speed advantage. Information theory quest.
 - Side quest: Zephyr. TSP study.
 
-House Phaelanmyr -- Use inference and statistics to learn others' secrets. Perhaps some cryptography.
-
+House Phaelanmyr. Those of House Phaelanmyr bear the Mark of Shadow, and carry two faces: they are the house of entertainment, music, and art, and the house of spies and secrecy.
 - Main quest: Bayesian inference and pattern recognition. Demo pyMC.
 - Side quest: either cryptography competition with Medani or invisibility cloak.
 
-House Saryn -- Sentiment analysis? Want to recreate intelligent constructs because they want to put our consciousness into forgelings (!!!). This is controversial because all Kalashi will effectively die. This house is biased against Kalashiand toward forgelings.
-
+House Saryn -- Bearing the Mark of Scribing, the Saryns are masters of the written word, working as mediators, translators, and mediators of the law.
 - Main quest: sentiment analysis to recreate intelligent forgelings.
 - Side quest: predict and influence election results with sentiment analaysis.
 
-House Thagash -- Prospecting for eldershards.
-
+House Thagash. The youngest house, Thagash consists of reckless prospectors and bounty hunters who use the Mark of Finding to locate deposits of Eldershards and dangerous criminals alike.
 - Main quest: investigation of some content from the hydrocarbon exploration textbook
 - Side quest: 
 
-House Vernalis -- responsible for breeding ordinary and magical animals.
-
+House Vernalis. Those of House Vernalis bear the Mark of Handling, which gives them a bond to natural creatures; their main business is breeding magical and ordinary animals.
 - Main quest: breed super species to kill off invaders. Population genetics, systems of ODEs, and stochastic processes (probably some markov, birth-death, diffusion theory, etc.) See Mathematical Population Genetics or Martin Novak's book
 - Side quest:
