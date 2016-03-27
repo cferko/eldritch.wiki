@@ -72,7 +72,7 @@ __Roleplaying theme.__ The ethics of surveillance. House Kjaldar is a thinly-vei
 
 __Side quest.__ Todo.
 
-## House Larenthil. 
+## House Larenthil 
 
 __Plot summary.__ The Larenthils are masters of sea and sky, using the Mark of Storm to control the weather and operate elemental airships. They have vowed to use their control of the weather only for agricultural purposes, never military; thus they have ended many a drought, earning the approval of farmers across Caeros, but turned down every general's request for punishing snow to halt troops' advance.
 
