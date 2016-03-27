@@ -1,7 +1,7 @@
 # The Twelve Houses
 
 This page summarizes the campaigns for each of the twelve houses at a high level, including the flavor of tasks they will be working on (simulation, analytical modeling, feature extraction and learning, etc.), the real-world subject area which inspired the campaign, the relative level of difficulty/abstraction for the campaign, and so forth. These descriptors might be useful in informing the assignment of students to houses.
-
+or
 ## House Cadon
 
 __Plot summary.__ The members of House Cadon are master inventors and engineers. They have used magic to construct some of the greatest accomplishments of humanity, including the sentient constructs known as Forgelings, the elemental train known as Zephyr (in collaboration with House Oraite), and the air ships that dot the skies of Caeros (working with House Larenthil).
@@ -100,7 +100,7 @@ __Roleplaying theme.__ The nature of biases and xenophobia. Why do we instinctiv
 
 __Side quest.__ Todo.
 
-## House Oraite. 
+## House Oraite
 
 __Plot summary.__ Oraite carries the Mark of Passage and dominate the business of travel, operating the massive magical train called Zephyr which travels across Caeros. As such, House Oraite has become very wealthy from transporting goods and people from one corner of the continent to another; they have single-handedly kept the lines of trade flowing for over 2,000 years.
 
@@ -114,7 +114,7 @@ __Roleplaying theme__. The philosophy of teleportation. If a machine copies all 
 
 __Side quest.__ Todo.
 
-## House Phaelanmyr. 
+## House Phaelanmyr
 
 __Plot summary.__ To most of Caeros, House Phaelanmyr is the house of entertainment: they operate many theaters and art houses, and are the patrons of countless bards and artists. All who have gone to see a play have benefited from the works of House Phaelanmyr. But just as a play deceives and presents a false reality, this House has a second face: they are the house of espionage, of secrets, and of conspiracy. The members of House Phaelanmyr are experts at sneaking into guarded locations, gathering intelligence, and escaping without a trace.
 
