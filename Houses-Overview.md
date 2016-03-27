@@ -167,3 +167,20 @@ __Campaign type__. Studying properties of an analytical model. Students will mos
 __Roleplaying theme__. Bioethics. Is it morally permissible to breed a new and entirely different species to achieve a selfish end?
 
 __Side quest__. Todo.
+
+## House Allegiances
+
+This sections documents the alliances and rivalries between houses, as it exists at the beginning of the Eldritch game session.
+* House Saryn is in conflict with House Phaelanmyr.
+* House Medani is in conflict with House Phaelanmyr.
+* House Oraite is in conflict with House Larenthil.
+* House Medani is in conflict with House Donric.
+* House Thagash is in conflict with House Donric.
+* House Thagash is in conflict with House Cadon.
+* House Cadon is allied with House Larenthil.
+* House Cadon is allied with House Oraite.
+* House Phaelanmyr is allied with House Ghammara.
+* House Saryn is allied with House Oraite.
+* House Saryn is allied with House Larenthil.
+
+TODO: Complete this list with Kjaldar, Jeordo, Vernalis, and add reasoning.
