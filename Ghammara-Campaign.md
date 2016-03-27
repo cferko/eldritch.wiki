@@ -1,5 +1,9 @@
 This is a rough draft of the documentation for the House Ghammara campaign.
 
+## Summary
+
+House Ghammara bears the Mark of Hospitality, and they license inns and restaurants throughout Caeros. They also operate a series of enclaves which are politically neutral and can offer sanctuary to refugees. In this campaign, they wish to escape the invading aberrants by bodily escaping to the dream world of Kal Dorn. To figure out how to do this, they create magical probes which hitch a ride with guests in Ghammara inns, traveling to Kal Dorn nightly and sending their images back. Students use the scikit-image library in Python to learn basic techniques of computer vision in order to analyze these images.
+
 ## Team Makeup
 
 Ghammara is especially sympathetic to Khalashi, and much of their campaign involves plotting. Exception for a possible application in making their decision function stochastic, random number generation is probably not needed. Therefore, Ghammara will consist of 2 Khalashi, 1 human, and 1 forgeling.
