@@ -16,7 +16,7 @@ __Roleplaying theme.__ Income inequality. Parleys and ultimatums will investigat
 
 __Side quest.__ Todo.
 
-## House Donric. 
+## House Donric
 
 __Plot summary.__ House Donric is full of soldiers and bodyguards, and they are the only faction in Caeros allowed to maintain a standing army. As such, they intend to take the fight to the aberrants and end the invasion by force.
 
