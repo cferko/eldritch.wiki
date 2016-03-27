@@ -2,7 +2,7 @@
 
 This page summarizes the campaigns for each of the twelve houses at a high level, including the flavor of tasks they will be working on (simulation, analytical modeling, feature extraction and learning, etc.), the real-world subject area which inspired the campaign, the relative level of difficulty/abstraction for the campaign, and so forth. These descriptors might be useful in informing the assignment of students to houses.
 
-# House Cadon
+## House Cadon
 
 __Plot summary.__ The members of House Cadon are master inventors and engineers. They have used magic to construct some of the greatest accomplishments of humanity, including the sentient constructs known as Forgelings, the elemental train known as Zephyr (in collaboration with House Oraite), and the air ships that dot the skies of Caeros (working with House Larenthil).
 
@@ -16,7 +16,7 @@ __Roleplaying theme.__ Income inequality. Parleys and ultimatums will investigat
 
 __Side quest.__ Todo.
 
-# House Donric. 
+## House Donric. 
 
 __Plot summary.__ House Donric is full of soldiers and bodyguards, and they are the only faction in Caeros allowed to maintain a standing army. As such, they intend to take the fight to the aberrants and end the invasion by force.
 
@@ -30,7 +30,7 @@ __Roleplaying theme.__ The nature of intelligence. Although forbidden from creat
 
 __Side quest.__ Todo
 
-# House Ghammara 
+## House Ghammara 
 
 __Plot summary.__ House Ghammara bears the Mark of Hospitality, and they license inns and restaurants throughout Caeros. They also operate a series of enclaves which are politically neutral and can offer sanctuary to refugees, for those that can afford it.
 
@@ -44,7 +44,7 @@ __Roleplaying theme.__ The philosophy of mortality. To escape to the dream world
 
 __Side quest__. Todo
 
-# House Jeordo.  
+## House Jeordo.  
 
 __Plot summary.__ House Jeordo is the main source of magical healing services in Caeros -- they have ended many a plague, healed many a life-threatening wound, and assisted at many difficult births. But House Jeordo is not charitable by any means, and their steep rates have drawn considerable resentment.
 
@@ -58,7 +58,7 @@ __Roleplaing theme.__ Bioethics and human enhancement. If a human augments his b
 
 __Side quest.__ Todo
 
-# House Kjaldar
+## House Kjaldar
 
 __Plot summary.__ House Kjaldar is the banker of choice for the wealthy and powerful - including national governments and other Marked Houses. Bearers of the Mark of Warding, the members of this house have unparalleled expertise in constructing vaults, fortresses, and strongholds. The financial empire of House Kjaldar stretches across Caeros, and its influence ensures that the house has a say in any major undertaking that requires great wealth.
 
@@ -72,7 +72,7 @@ __Roleplaying theme.__ The ethics of surveillance. House Kjaldar is a thinly-vei
 
 __Side quest.__ Todo.
 
-# House Larenthil. 
+## House Larenthil. 
 
 __Plot summary.__ The Larenthils are masters of sea and sky, using the Mark of Storm to control the weather and operate elemental airships. They have vowed to use their control of the weather only for agricultural purposes, never military; thus they have ended many a drought, earning the approval of farmers across Caeros, but turned down every general's request for punishing snow to halt troops' advance.
 
@@ -86,7 +86,7 @@ __Roleplaying theme.__ Environmentalism. What is our duty to the earth and to ot
 
 __Side quest.__ Todo.
 
-# House Micaeli. 
+## House Micaeli. 
 
 __Plot summary.__ Nothing escapes the notice of House Micaeli, whose members bear the Mark of Detection and are master investigators, researchers, and spy catchers. Throughout history, they have been hired as bodyguards for those fearing conspiracy, private detectives by those seeking answers, and interrogators by those with tight-lipped captives.
 
@@ -100,7 +100,7 @@ __Roleplaying theme.__ The nature of biases and xenophobia. Why do we instinctiv
 
 __Side quest.__ Todo.
 
-# House Oraite. 
+## House Oraite. 
 
 __Plot summary.__ Oraite carries the Mark of Passage and dominate the business of travel, operating the massive magical train called Zephyr which travels across Caeros. As such, House Oraite has become very wealthy from transporting goods and people from one corner of the continent to another; they have single-handedly kept the lines of trade flowing for over 2,000 years.
 
@@ -114,7 +114,7 @@ __Roleplaying theme__. The philosophy of teleportation. If a machine copies all 
 
 __Side quest.__ Todo.
 
-# House Phaelanmyr. 
+## House Phaelanmyr. 
 
 __Plot summary.__ To most of Caeros, House Phaelanmyr is the house of entertainment: they operate many theaters and art houses, and are the patrons of countless bards and artists. All who have gone to see a play have benefited from the works of House Phaelanmyr. But just as a play deceives and presents a false reality, this House has a second face: they are the house of espionage, of secrets, and of conspiracy. The members of House Phaelanmyr are experts at sneaking into guarded locations, gathering intelligence, and escaping without a trace.
 
@@ -128,7 +128,7 @@ __Roleplaying theme.__ The ethics of secrecy. Is it wrong to uncover someone's p
 
 __Side quest.__ Either a short quest involving cryptography (a simple exercise involving Caesar ciphers, competing against House Micaeli), or a short quest about invisibility cloaks (using the real physics of metamaterials).
 
-# House Saryn
+## House Saryn
 
 __Plot summary.__ Bearing the Mark of Scribing, the Saryns are masters of the written word. It is the mark of a Saryn that proves the truthfulness of a Kjaldar letter of credit, and the magical *speaking stone* of a Saryn that lets someone send a message across Caeros. Working as mediators, translators, and vessels for long distance communication, those of House Saryn have played an invaluable role in bringing people and nations together.
 
@@ -142,7 +142,7 @@ __Roleplaying theme__. The singularity. Students find that House Saryn wishes to
 
 __Side quest__. Todo.
 
-# House Thagash. 
+## House Thagash. 
 
 __Plot summary__. The youngest house, Thagash consists of reckless prospectors and bounty hunters who use the Mark of Finding to locate deposits of Eldershards and dangerous criminals alike. Although many powerful factions in Caeros rely upon their ability to retrieve these previous gems, Thagash has made many enemies, including Houses Cadon and Donric.
 
@@ -154,6 +154,16 @@ __Roleplaying theme.__ As with House Larenthil, this campaign will investigate e
 
 __Side quest._ Todo. 
 
-House Vernalis. Those of House Vernalis bear the Mark of Handling, which gives them a bond to natural creatures; their main business is breeding magical and ordinary animals.
-- Main quest: breed super species to kill off invaders. Population genetics, systems of ODEs, and stochastic processes (probably some markov, birth-death, diffusion theory, etc.) See Mathematical Population Genetics or Martin Novak's book
-- Side quest:
+## House Vernalis. 
+
+__Plot summary__. Those of House Vernalis bear the Mark of Handling, which gives them a bond to natural creatures. The most significant business of the house is the breeding and sale of animals. Through use of the mark and eldritch magic, House Vernalis has developed the art of magebreeding -- weaving magic into natural bloodlines, binding new strengths into mundane creatures. 
+
+In our plot, House Vernalis seeks to slow or stop the invasion of aberrants by breeding an entirely new species of magic-enhanced predators. These predators, House Vernalis hopes, will eliminate the aberrant invaders but leave humans and their livestock untouched. 
+
+__Real-world subject__. Population dynamics. Students will study systems of differential equations, such as the Lotka-Volterra equations, to predict how their interventions will affect the population of invading aberrants in the game world.
+
+__Campaign type__. Studying properties of an analytical model. Students will mostly extract predictions from mathematical models in the form of systems of differential equations, and use this to make in-game decisions.
+
+__Roleplaying theme__. Bioethics. Is it morally permissible to breed a new and entirely different species to achieve a selfish end?
+
+__Side quest__. Todo.
