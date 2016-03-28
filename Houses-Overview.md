@@ -171,16 +171,19 @@ __Side quest__. Todo.
 ## House Allegiances
 
 This sections documents the alliances and rivalries between houses, as it exists at the beginning of the Eldritch game session.
-* House Saryn is in conflict with House Phaelanmyr.
-* House Medani is in conflict with House Phaelanmyr.
-* House Oraite is in conflict with House Larenthil.
-* House Medani is in conflict with House Donric.
-* House Thagash is in conflict with House Donric.
-* House Thagash is in conflict with House Cadon.
-* House Cadon is allied with House Larenthil.
-* House Cadon is allied with House Oraite.
-* House Phaelanmyr is allied with House Ghammara.
-* House Saryn is allied with House Oraite.
-* House Saryn is allied with House Larenthil.
-
-TODO: Complete this list with Kjaldar, Jeordo, Vernalis, and add reasoning.
+* House Saryn is in conflict with House Phaelanmyr, because Phaelanmyr's shadowy arm of espionage directly works against Saryn's goal of open communication and transparency.
+* House Micaeli is in conflict with House Phaelanmyr, because Micaeli investigators and spy catchers make a point of extracting secrets from the Phaelanmyr.
+* House Oraite is in conflict with House Larenthil, because Zephyr and the air ships compete for demand in transporting goods across Caeros.
+* House Donric is in conflict with House Cadon, since the forgelings built by House Cadon took business away from House Donric during the Last War.
+* House Donric is in conflict with House Thagash, since Thagash's bounty hunters take business away from House Donric's mercenaries.
+* House Donric is allied with House Vernalis, since Vernalis breeds all of the steeds and warhorses for their Blade Guild.
+* House Donric is allied with House Jeordo, since Donric often calls upon Jeordo healers to patch up its soldiers.
+* House Jeordo is in conflict with House Vernalis, since Vernalis grows some magical plants that can be used as healing remedies, providing competition for Jeordo healers.
+* House Thagash is allied with House Kjaldar, since Thagash is primarily responsible for locating the Eldershards which often end up in Kjaldar vaults.
+* House Thagash is in a complicated relationship with House Cadon. On one hand, House Thagash is the youngest of the Marked Houses and wants to take the eldest house down a notch, leading them to make antagonistic moves against Cadon. But House Cadon cannot return the aggression because they are too reliant upon Eldershards for their magical creations.
+* House Cadon is allied with House Larenthil, due to their collaboration in designing the air ships.
+* House Cadon is allied with House Oraite, due to their collaboration in building Zephr.
+* House Phaelanmyr is allied with House Ghammara, because Phaelanmyr performers often work in Ghammara inns and hostels.
+* House Saryn is allied with House Oraite, because Saryn often uses Zephyr to transport messages and diplomats.
+* House Saryn is allied with House Larenthil, because Saryn often uses airships to transport messages and diplomats.
+* House Vernalis is in conflict with House Saryn, since Vernalis breeds carrier birds that can transport messages, providing competition for Saryn's messengers and sending stones.
