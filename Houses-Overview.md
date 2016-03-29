@@ -152,7 +152,7 @@ __Real-world subject__. Petroleum engineering. Despite the seeming dullness of t
 
 __Roleplaying theme.__ As with House Larenthil, this campaign will investigate environmentalism. What duty do we have to conserve natural resources (such as Eldershards, in this case), even in the face of extreme need?
 
-__Side quest._ Todo. 
+__Side quest.__ Todo. 
 
 ## House Vernalis. 
 
