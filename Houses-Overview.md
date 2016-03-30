@@ -50,7 +50,7 @@ __Plot summary.__ House Jeordo is the main source of magical healing services in
 
 In our campaign, the healers plan to create microscopic constructs that can heal humans using these same principles of magical healing. Such constructs, House Jeordo argues, could be injected into the bodies of soldiers and heal them continuously in combat, giving them the edge needed to defeat the aberrants.
 
-__Real-world subject.__ Swarm intelligence. Students investigate the artificial intelligence and collective behavior, implementing simplified versions of standard algorithms like ant colony optimization.
+__Real-world subject.__ Swarm intelligence. Students investigate the artificial intelligence of collective behavior, implementing simplified versions of standard algorithms like ant colony optimization.
 
 __Campaign type.__ Simulating dynamical systems. To determine how their healing constructs should behave, students simulate their healing efficacy using a mathematical model with well-defined rules. As in other campaigns which focus on simulation, students run multiple realizations and collect data on the results.
 
