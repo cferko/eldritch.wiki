@@ -1,7 +1,7 @@
 # The Twelve Houses
 
 This page summarizes the campaigns for each of the twelve houses at a high level, including the flavor of tasks they will be working on (simulation, analytical modeling, feature extraction and learning, etc.), the real-world subject area which inspired the campaign, the relative level of difficulty/abstraction for the campaign, and so forth. These descriptors might be useful in informing the assignment of students to houses.
-or
+
 ## House Cadon
 
 __Plot summary.__ The members of House Cadon are master inventors and engineers. They have used magic to construct some of the greatest accomplishments of humanity, including the sentient constructs known as Forgelings, the elemental train known as Zephyr (in collaboration with House Oraite), and the air ships that dot the skies of Caeros (working with House Larenthil).
